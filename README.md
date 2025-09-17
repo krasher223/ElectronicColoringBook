@@ -1,4 +1,4 @@
-# Coloring App
+# ElectronicColoringBook
 
 Простое приложение для раскрашивания, созданное на C# с использованием Windows Forms.
 
